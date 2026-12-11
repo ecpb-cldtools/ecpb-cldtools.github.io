@@ -1,0 +1,865 @@
+{
+  "ip_ranges": [
+    {
+      "range": "34.197.76.213/32",
+      "region": "US",
+      "service": "INTERCOM-OUTBOUND"
+    },
+    {
+      "range": "35.169.138.21/32",
+      "region": "US",
+      "service": "INTERCOM-OUTBOUND"
+    },
+    {
+      "range": "52.44.63.161/32",
+      "region": "US",
+      "service": "INTERCOM-OUTBOUND"
+    },
+    {
+      "range": "52.70.27.159/32",
+      "region": "US",
+      "service": "INTERCOM-OUTBOUND"
+    },
+    {
+      "range": "35.171.78.91/32",
+      "region": "US",
+      "service": "INTERCOM-OUTBOUND"
+    },
+    {
+      "range": "34.231.68.152/32",
+      "region": "US",
+      "service": "INTERCOM-OUTBOUND"
+    },
+    {
+      "range": "18.97.36.0/25",
+      "region": "US",
+      "service": "INTERCOM-ENDPOINTS"
+    },
+    {
+      "range": "100.24.255.225/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.25.59.110/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.28.79.136/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.29.232.73/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.30.106.199/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.48.155.41/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.49.184.188/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.49.65.110/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.50.18.242/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.55.117.161/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.55.204.177/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.55.212.238/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.56.57.234/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.57.10.239/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.59.57.129/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.59.74.43/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.60.118.104/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.61.215.66/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.61.225.117/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.61.43.16/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.61.63.233/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.61.71.248/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.62.143.14/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.63.140.65/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "100.63.241.137/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "107.23.244.226/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "13.217.181.179/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "13.217.188.191/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "174.129.19.75/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.204.161.217/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.204.84.238/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.213.175.195/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.213.34.230/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.214.104.244/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.214.199.223/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.233.210.97/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.233.76.244/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.235.228.199/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "18.235.39.206/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.192.76.174/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.192.8.160/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.193.128.90/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.193.215.223/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.193.234.248/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.194.196.176/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.194.25.32/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.195.211.96/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.195.78.141/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.196.191.206/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.196.245.165/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.196.29.190/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.196.45.174/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.197.23.217/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.197.63.228/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "184.72.174.7/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "23.20.109.222/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.208.42.172/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.209.143.227/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.213.193.218/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.214.99.228/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.216.224.76/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.219.198.129/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.219.44.39/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.222.43.66/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.223.119.24/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.224.19.135/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.226.189.205/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.227.137.233/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.227.187.198/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.227.56.220/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.229.168.136/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.229.44.48/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.229.68.142/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.232.142.31/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.233.126.156/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.234.1.132/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.234.130.248/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.234.53.175/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "3.83.70.54/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.193.122.125/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.197.10.63/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.200.201.29/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.200.69.12/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.201.139.192/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.201.166.127/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "32.202.64.254/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.198.195.56/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.204.22.185/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.205.0.174/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.205.210.108/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.206.161.70/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.225.225.97/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.225.47.142/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.228.114.217/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.229.27.225/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.230.240.42/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.233.144.179/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.235.55.95/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.237.181.210/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.238.79.173/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "34.239.30.227/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "35.168.136.213/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "35.169.120.13/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "35.173.156.27/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "35.174.251.43/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.198.133.131/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.199.55.54/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.205.204.127/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.205.233.45/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.209.92.12/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.212.151.229/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.213.201.45/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.217.11.180/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.221.248.178/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "44.223.128.140/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "50.19.223.72/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.2.239.97/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.20.128.98/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.20.177.25/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.201.16.82/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.206.81.140/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.21.204.72/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.22.31.81/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.23.39.121/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.3.94.165/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.4.140.182/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.44.239.56/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.44.88.139/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.5.130.221/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.54.174.34/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.55.18.18/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.6.103.189/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.6.7.31/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.7.15.82/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.7.240.119/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.7.51.108/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.70.218.174/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "52.70.77.109/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.147.89.192/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.159.80.189/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.161.250.202/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.167.0.108/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.173.140.188/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.175.174.246/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.175.20.193/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.196.168.96/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.204.50.155/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.205.19.38/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.209.231.86/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.224.103.83/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.227.244.181/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.235.71.252/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.243.240.39/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.83.237.154/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.84.70.242/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.85.71.97/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.87.171.169/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.87.213.223/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.88.203.179/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.88.99.97/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "54.92.240.197/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "98.83.78.251/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "98.89.241.117/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "98.90.130.251/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    },
+    {
+      "range": "98.91.84.195/32",
+      "region": "US",
+      "service": "INTERCOM-GENERAL"
+    }
+  ],
+  "date": "2026-12-10"
+}
